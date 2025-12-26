@@ -1,0 +1,187 @@
+{
+  "design_system": {
+    "identity": {
+      "name": "EduScan AI",
+      "tone": "Professional, Intelligent, Efficient, Trustworthy",
+      "archetype": "Swiss & High-Contrast",
+      "principles": [
+        "Clarity over Decoration: Data must be readable instantly.",
+        "Trust through Precision: Clean lines, exact alignment.",
+        "Human-Centric AI: Technology should feel helpful, not invasive."
+      ]
+    },
+    "typography": {
+      "font_family": {
+        "headings": "Manrope, sans-serif",
+        "body": "Inter, sans-serif",
+        "mono": "JetBrains Mono, monospace"
+      },
+      "weights": {
+        "light": 300,
+        "regular": 400,
+        "medium": 500,
+        "semibold": 600,
+        "bold": 700
+      },
+      "scale": {
+        "h1": "text-4xl md:text-5xl font-bold tracking-tight",
+        "h2": "text-3xl font-semibold tracking-tight",
+        "h3": "text-2xl font-semibold",
+        "body_lg": "text-lg leading-relaxed",
+        "body_base": "text-base leading-relaxed",
+        "caption": "text-sm text-muted-foreground"
+      }
+    },
+    "colors": {
+      "palette": {
+        "primary": {
+          "name": "Academic Blue",
+          "hex": "#2563eb",
+          "tailwind": "blue-600",
+          "usage": "Primary buttons, active states, key highlights"
+        },
+        "secondary": {
+          "name": "Slate Neutral",
+          "hex": "#475569",
+          "tailwind": "slate-600",
+          "usage": "Secondary text, borders, inactive icons"
+        },
+        "background": {
+          "light": "#f8fafc",
+          "dark": "#020617",
+          "paper_light": "#ffffff",
+          "paper_dark": "#0f172a"
+        },
+        "status": {
+          "success": "#10b981",
+          "warning": "#f59e0b",
+          "error": "#ef4444",
+          "info": "#3b82f6"
+        }
+      },
+      "gradients": {
+        "hero_overlay": "linear-gradient(to bottom right, rgba(37, 99, 235, 0.1), rgba(15, 23, 42, 0.05))",
+        "glass_surface": "rgba(255, 255, 255, 0.7)"
+      }
+    },
+    "spacing": {
+      "container_padding": "p-6 md:p-8 lg:p-12",
+      "section_gap": "gap-8 md:gap-12",
+      "component_gap": "gap-4",
+      "border_radius": {
+        "sm": "rounded-sm",
+        "md": "rounded-md",
+        "lg": "rounded-lg",
+        "xl": "rounded-xl",
+        "full": "rounded-full"
+      }
+    },
+    "shadows": {
+      "card": "shadow-sm hover:shadow-md transition-shadow duration-200",
+      "dropdown": "shadow-lg border border-slate-100 dark:border-slate-800",
+      "focus": "ring-2 ring-blue-500 ring-offset-2"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-blue-600 text-white hover:bg-blue-700 shadow-sm rounded-md px-4 py-2 font-medium transition-all active:scale-95",
+      "secondary": "bg-white text-slate-900 border border-slate-200 hover:bg-slate-50 shadow-sm rounded-md px-4 py-2 font-medium transition-all",
+      "ghost": "bg-transparent text-slate-600 hover:bg-slate-100 hover:text-slate-900 rounded-md px-4 py-2 transition-all",
+      "destructive": "bg-red-600 text-white hover:bg-red-700 shadow-sm rounded-md px-4 py-2 font-medium transition-all"
+    },
+    "cards": {
+      "dashboard_widget": "bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl p-6 shadow-sm hover:border-blue-200 dark:hover:border-blue-900 transition-colors",
+      "feature_card": "group relative overflow-hidden rounded-2xl border border-slate-200 bg-white p-8 hover:shadow-lg transition-all"
+    },
+    "inputs": {
+      "default": "flex h-10 w-full rounded-md border border-slate-300 bg-transparent px-3 py-2 text-sm placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50",
+      "search": "pl-10"
+    },
+    "navigation": {
+      "sidebar": "w-64 h-screen bg-slate-900 text-slate-300 flex flex-col border-r border-slate-800",
+      "sidebar_link": "flex items-center gap-3 px-4 py-3 rounded-md hover:bg-slate-800 hover:text-white transition-colors",
+      "sidebar_link_active": "bg-blue-600 text-white shadow-md"
+    }
+  },
+  "layouts": {
+    "dashboard_grid": "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6",
+    "bento_grid": "grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-4 auto-rows-[minmax(180px,auto)]",
+    "form_container": "max-w-md w-full mx-auto bg-white p-8 rounded-xl shadow-lg border border-slate-100"
+  },
+  "assets": {
+    "images": {
+      "login_hero": {
+        "url": "https://images.pexels.com/photos/6280728/pexels-photo-6280728.jpeg",
+        "alt": "Modern university campus architecture",
+        "usage": "Split screen login page background (left side)"
+      },
+      "student_dashboard_hero": {
+        "url": "https://images.pexels.com/photos/8199596/pexels-photo-8199596.jpeg",
+        "alt": "Diverse students studying in library",
+        "usage": "Student dashboard welcome banner or profile background"
+      },
+      "face_scan_demo": {
+        "url": "https://images.pexels.com/photos/8090151/pexels-photo-8090151.jpeg",
+        "alt": "Face recognition technology visualization",
+        "usage": "Landing page feature section or enrollment guide"
+      },
+      "faculty_hero": {
+        "url": "https://images.pexels.com/photos/3184328/pexels-photo-3184328.jpeg",
+        "alt": "Professor teaching seminar",
+        "usage": "Faculty dashboard or landing page faculty section"
+      }
+    },
+    "icons": {
+      "library": "lucide-react",
+      "preferred_set": "Use Lucide React for all UI icons (User, Calendar, CheckCircle, XCircle, AlertTriangle, BarChart3, Settings, LogOut)"
+    }
+  },
+  "motion": {
+    "transitions": {
+      "default": "transition-all duration-200 ease-in-out",
+      "slow": "transition-all duration-500 ease-out"
+    },
+    "animations": {
+      "fade_in": "animate-in fade-in duration-500",
+      "slide_up": "animate-in slide-in-from-bottom-4 duration-500",
+      "pulse_slow": "animate-pulse duration-[3000ms]"
+    }
+  },
+  "accessibility": {
+    "rules": [
+      "Ensure 4.5:1 contrast ratio for normal text.",
+      "Use semantic HTML (main, nav, aside, section).",
+      "All images must have alt text.",
+      "Interactive elements must have focus states (ring-2).",
+      "Do not rely on color alone for status (use icons + text)."
+    ]
+  },
+  "instructions_to_main_agent": {
+    "general": "You are building a professional academic dashboard. Prioritize clarity, data density, and speed. Avoid excessive decorative elements. The 'Face Scan' feature should feel high-tech but secure.",
+    "theme_implementation": "Implement a 'Light Mode' first approach, but ensure all Tailwind classes support 'dark:' variants. Use 'bg-background' and 'text-foreground' semantic classes.",
+    "component_usage": "Use Shadcn/UI components for all interactive elements (Dialogs, Dropdowns, Forms). Customize them using the 'components' section styles above. Do not build complex interactive components from scratch.",
+    "charts": "Use 'recharts' for analytics. Style them to match the theme (minimalist, thin lines, clear tooltips).",
+    "face_recognition_ui": "For the webcam feed, use a rounded-xl container with a 'scanning' overlay animation (a moving horizontal line) to indicate activity.",
+    "testing": "Add 'data-testid' to all buttons, inputs, and key containers."
+  },
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients",
+    "Don't make generic centered layouts, simplistic gradients, and uniform styling.",
+    "Create depth through layered design elements with z-index hierarchy",
+    "Use glass-morphism effects with backdrop filters (12-24px blur)",
+    "You MUST NOT apply universal transition. Eg: transition: all. This results in breaking transforms. Always add transitions for specific interactive elements like button, input excluding transforms",
+    "You MUST NOT center align the app container, ie do not add .App { text-align: center; } in the css file. This disrupts the human natural reading flow of text",
+    "Always use modern button styles like pill-shaped, or sharp button with interaction animations & color relevant to the app style",
+    "NEVER: use AI assistant Emoji characters like 🤖🧠💭💡🔮🎯📚🎭🎬🎪🎉🎊🎁🎀🎂🍰🎈🎨🎰💰💵💳🏦💎🪙💸🤑📊📈📉💹🔢🏆🥇 etc for icons.",
+    "Every interaction needs micro-animations - hover states, transitions, parallax effects, and entrance animations. Static = dead.",
+    "Use 2-3x more spacing than feels comfortable. Cramped designs look cheap.",
+    "Subtle grain textures, noise overlays, custom cursors, selection states, and loading animations: separates good from extraordinary.",
+    "Main agent relies on these image URLs. Missing categories (especially sponsor logos) = main agent will use placeholder text which is FORBIDDEN",
+    "Prioritize using pre-existing components from src/components/ui when applicable",
+    "Create new components that match the style and conventions of existing components when needed",
+    "Examine existing components to understand the project's component patterns before creating new ones",
+    "Components MUST use named exports (export const ComponentName = ...)",
+    "Pages MUST use default exports (export default function PageName() {...})",
+    "Use 'sonner' for toasts. Sonner component are located in /app/src/components/ui/sonner.tsx"
+  ]
+}
